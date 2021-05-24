@@ -1,3 +1,4 @@
 - [Home](https://github.com/bcaitech1/p4-fr-connectnet/wiki)
+- [그라운드룰](https://github.com/bcaitech1/p4-fr-connectnet/wiki/그라운드룰)
 - 회의록
   - [5/24](https://github.com/bcaitech1/p4-fr-connectnet/wiki/5_24_회의록)
