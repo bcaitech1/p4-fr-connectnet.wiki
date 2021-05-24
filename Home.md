@@ -1,1 +1,9 @@
-Welcome to the p4-fr-connectnet wiki!
+# ConnectNet 수식 인식기
+
+## 팀인원
+- 김현우
+- 배철환
+- 서준배
+- 윤준호
+- 임기홍
+- 조호성
