@@ -1,5 +1,8 @@
 # ConnectNet 수식 인식기
-- 2021/5/24 ~ 2021/6/14
+|Title|Task|Date|Team|
+|---|---|---|---|
+|수식 인식|OCR(Optical character recognition)|2021.04.26 ~ 2021.05.21|5조 ConnectNet|
+ 
 
 ## 팀
 - 김현우
