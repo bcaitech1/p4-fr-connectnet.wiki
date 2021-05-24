@@ -1,4 +1,4 @@
-# ConnectNet 수식 인식기
+# ConnectNet 수식 인식기 🖼🆎🔍
 |Title|Task|Date|Team|
 |---|---|---|---|
 |수식 인식|OCR(Optical character recognition)|2021.05.46 ~ 2021.06.15|5조 ConnectNet|
