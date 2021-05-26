@@ -1,1 +1,1 @@
-부스트캠프 Tech AI Stage4 CoonectNet
+부스트캠프 Tech AI Stage4 ConectNet
