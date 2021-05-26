@@ -1,8 +1,8 @@
 # ConnectNet 수식 인식기 🖼🆎🔍
-|Title|Task|Date|Team|
-|---|---|---|---|
-|수식 인식|OCR(Optical character recognition)|2021.05.46 ~ 2021.06.15|5조 ConnectNet|
- 
+|Task|Date|Team|
+|---|---|---|
+|수식 이미지를 latex 포맷의 텍스트로 변환하는 문제|2021.05.24 ~ 2021.06.15|5조 ConnectNet|
+
 
 ## 팀 👧🧑🧑🧑🧑🧑
 - 김현우
