@@ -22,3 +22,4 @@
 |[6/14](https://github.com/bcaitech1/p4-fr-connectnet/wiki/6_14_회의록)|[6/15](https://github.com/bcaitech1/p4-fr-connectnet/wiki/6_15_회의록)|-|-|-|
 
 ## 지식공유방
+- [베이스코드 수정사항](https://github.com/bcaitech1/p4-fr-connectnet/wiki/베이스코드_수정)
