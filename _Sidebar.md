@@ -1,6 +1,5 @@
 - [Home](https://github.com/bcaitech1/p4-fr-connectnet/wiki)
 - [그라운드룰](https://github.com/bcaitech1/p4-fr-connectnet/wiki/그라운드룰)
-- [깃형식](https://github.com/bcaitech1/p4-fr-connectnet/wiki/깃형식)
 - 회의록
 
 |월|화|수|목|금|
