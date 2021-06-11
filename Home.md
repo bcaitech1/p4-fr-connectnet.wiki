@@ -24,3 +24,4 @@
 ## 코드공유방
 - [베이스코드 수정사항](https://github.com/bcaitech1/p4-fr-connectnet/wiki/베이스코드_수정)
 - [adaptive 2d](https://github.com/bcaitech1/p4-fr-connectnet/wiki/adaptive_2d)
+- [localy-ff](https://github.com/bcaitech1/p4-fr-connectnet/wiki/local_FF)
